@@ -1,0 +1,9 @@
+
+# Paths (reviewers: adjust these to your local paths)
+assets_root: ./data/assets                # EHRSHOT assets directory (contains splits/ and benchmark/)
+sqlite_path: ./data/omop_db.sqlite3       # SQLite DB built from raw OMOP tables
+
+# General
+visit_anchor: earliest                    # earliest | latest
+task: acute_mi                            # los | readmission | pancreatic_cancer | acute_mi
+seed: 42

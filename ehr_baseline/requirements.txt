@@ -1,0 +1,9 @@
+
+pandas>=2.2.2
+numpy>=1.26.4
+python-dateutil>=2.9
+tqdm>=4.66.4
+scikit-learn>=1.4.2
+lightgbm>=4.3.0
+tabpfn>=0.1.10
+torch>=2.2.0

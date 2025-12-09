@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-core
+langgraph
+vllm
+python-dotenv
+numpy
+transformers
+pydantic
+openai
+tinker
+pandas
+
